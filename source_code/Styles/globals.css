@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');
+
+:root {
+    --font-default: 'Nunito';
+
+    --background: 43.3 100% 96.5%;
+    --foreground: 20 14.3% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 14.3% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14.3% 4.9%;
+    --primary: 35.5 91.7% 32.9%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 43.3 100% 96.5%;
+    --secondary-foreground: 20 14.3% 4.9%;
+    --accent: 27.4 87.6% 33.1%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 43.3 100% 96.5%;
+    --muted-foreground: 20 14.3% 45%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 43.3 100% 91.8%;
+    --input: 43.3 100% 91.8%;
+    --ring: 35.5 91.7% 32.9%;
+    --sidebar-background: 32 45% 25%;
+    --sidebar-foreground: 43.3 100% 96.5%;
+    --sidebar-primary: 35.5 91.7% 32.9%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 27.4 87.6% 33.1%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 32 45% 35%;
+    --sidebar-ring: 35.5 91.7% 32.9%;
+}
+
+body {
+    font-family: var(--font-default);
+}
